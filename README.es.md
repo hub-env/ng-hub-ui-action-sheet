@@ -289,6 +289,10 @@ La lista completa está en [`docs/css-variables-reference.md`](docs/css-variable
 }
 ```
 
+## Cristal
+
+El cristal lo activa la capa de cristal de `ng-hub-ui-ds`: pon `[data-hub-glass]`, o `data-theme="glass"`, en un ancestro. El panel de la hoja se vuelve translúcido, con el brillo y el filo de luz, y desenfoca lo que hay detrás. La hoja se monta en `document.body`, así que el atributo debe ir en `<body>` o en `<html>`. Sin la capa no cambia nada: cada valor vuelve al opaco que tenía antes. La luz del puntero necesita `provideHubGlassLight()` de `ng-hub-ui-utils`.
+
 ## 🤝 Contribución
 
 ¡Las contribuciones son bienvenidas! Tanto informes de error, ejemplos y documentación como código.

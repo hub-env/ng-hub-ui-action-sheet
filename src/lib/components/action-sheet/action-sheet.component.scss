@@ -89,9 +89,14 @@ $focus-ring-color: var(--hub-action-sheet-focus-ring-color, var(--hub-sys-focus-
 	margin: #{$inset};
 	padding: #{$padding};
 	border-radius: #{$border-radius};
-	background-color: #{$bg};
+	background-color: color-mix(in srgb, #{$bg} var(--hub-sys-glass-opacity, 100%), transparent);
+	background-image: var(--hub-sys-glass-sheen, none);
+	-webkit-backdrop-filter: var(--hub-sys-glass-filter, none);
+	backdrop-filter: var(--hub-sys-glass-filter, none);
 	color: #{$color};
-	box-shadow: #{$shadow};
+	box-shadow:
+		var(--hub-sys-glass-rim, 0 0 #0000),
+		#{$shadow};
 	// The accent's third role. The sheet paints nothing with it — it is a hook for a
 	// consumer dressing the sheet — so it has to be declared for `var()` to find it.
 	// Declared on the sheet rather than on the host so that a `panelClass` rule
@@ -109,6 +114,7 @@ $focus-ring-color: var(--hub-action-sheet-focus-ring-color, var(--hub-sys-focus-
 .hub-action-sheet__sheet:focus-visible {
 	outline: 0;
 	box-shadow:
+		var(--hub-sys-glass-rim, 0 0 #0000),
 		#{$shadow},
 		0 0 0 #{$focus-ring-width} #{$focus-ring-color};
 }

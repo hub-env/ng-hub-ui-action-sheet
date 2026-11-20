@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0/).
 
+## [22.4.0] - 2026-11-20
+
+### Added
+
+- **The sheet follows the glass layer of `ng-hub-ui-ds`.** Under an ancestor with `[data-hub-glass]` or
+  `data-theme="glass"` the sheet panel turns translucent and blurs what is behind it, with the sheen and
+  the light rim. The sheet is mounted on `document.body`, so the attribute has to be on `<body>` or
+  `<html>`. Without the layer the sheet paints exactly as before.
+
 ## [22.3.4] - 2026-11-04
 
 ### Fixed

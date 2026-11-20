@@ -138,6 +138,7 @@ The entry point does export `HubActionSheetComponent`, which contradicted that s
 | **Structure** | BEM classes (`hub-action-sheet__sheet`, `__action`, `__group`…) | ❌ |
 | **Scope** | Tokens set through `panelClass`, on the sheet itself | ✅ |
 | | Tokens set application-wide on `:root` — the sheet declares none of its own | ❌ |
+| **Glass** | Translucent sheet panel with blur under the `ng-hub-ui-ds` glass layer | ❌ |
 
 ---
 

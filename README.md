@@ -286,6 +286,10 @@ The full list lives in [`docs/css-variables-reference.md`](docs/css-variables-re
 }
 ```
 
+## Glass
+
+Glass is switched on by the glass layer of `ng-hub-ui-ds`: put `[data-hub-glass]`, or `data-theme="glass"`, on an ancestor. The sheet panel turns translucent, with the sheen and the light rim, and blurs what is behind it. The sheet is mounted on `document.body`, so put the attribute on `<body>` or `<html>`. Without the layer nothing changes: every value falls back to the opaque one it had before. The pointer light needs `provideHubGlassLight()` from `ng-hub-ui-utils`.
+
 ## 🤝 Contribution
 
 Contributions are welcome — bug reports, examples and documentation as much as code.

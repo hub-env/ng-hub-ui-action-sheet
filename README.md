@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** The code of `ng-hub-ui-action-sheet` lives in [`hub-ui`](https://github.com/hub-env/hub-ui/tree/main/projects/action-sheet), with the other Hub UI packages. Issues and pull requests go there. The npm package is the same.
+
 # ng-hub-ui-action-sheet
 
 [Español](./README.es.md) | **English**
